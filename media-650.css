@@ -1,0 +1,39 @@
+@media all and (max-width: 40.625em) {
+  .sobremim__container {
+    flex-flow: column-reverse;
+    margin: 1.6rem;
+  }
+
+  .tecnologia__imagem {
+    width: 10rem;
+  }
+
+  .rodape__container {
+    flex-flow: column;
+  }
+
+  .destaque__badge-nuvemshop,
+  .destaque__badge-htmlcss {
+    padding: 0.65rem 2rem;
+  }
+
+  .destaque__badge-nuvemshop p,
+  .destaque__badge-htmlcss p {
+    font-size: 1.6rem;
+  }
+
+  .destaque__badge-ecommerce,
+  .destaque__badge-frontend {
+    padding: 0.65rem 2rem;
+  }
+
+  .destaque__badge-ecommerce p,
+  .destaque__badge-frontend p {
+    font-size: 1.6rem;
+  }
+
+  .oquedesenvolvo__icones {
+    justify-content: center;
+    gap: 2rem;
+  }
+}

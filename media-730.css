@@ -1,0 +1,16 @@
+@media all and (max-width: 45.625em) {
+  .hero {
+    position: relative;
+    padding: 40rem 2.5rem;
+    background-image:
+      linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),
+      url(Imagens/Banner\ mobile.webp);
+    background-position: 50%;
+    background-size: cover;
+  }
+
+  .hero__container {
+    position: absolute;
+    top: 1rem;
+  }
+}

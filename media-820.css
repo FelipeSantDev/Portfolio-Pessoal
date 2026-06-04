@@ -1,0 +1,43 @@
+@media all and (max-width: 51.25em) {
+  .destaque__card-imagem {
+    width: 45rem;
+  }
+
+  .hero__container {
+    max-width: 55rem;
+  }
+
+  .hero__titulo {
+    font-size: 2rem;
+  }
+
+  .destaque {
+    align-items: center;
+  }
+
+  .destaque__card-esquerda {
+    display: flex;
+    flex-flow: column-reverse;
+    height: 55rem;
+    gap: 0.6rem;
+    padding: 1rem;
+  }
+
+  .destaque__card-direita {
+    display: flex;
+    flex-flow: column;
+    height: 65rem;
+    gap: 0.6rem;
+    padding: 1rem;
+  }
+
+  .destaque__card-direita-imagem {
+    width: 50rem;
+  }
+
+  .destaque__card-textos-direita {
+    padding: 0 1.6rem;
+    margin-left: 0;
+    margin-right: 0;
+  }
+}

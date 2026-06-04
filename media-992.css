@@ -1,0 +1,15 @@
+@media all and (max-width: 62em) {
+  html {
+    font-size: 50%;
+  }
+
+  .hero {
+    background-image:
+      linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),
+      url(Imagens/Diminuir\ ligeirament.png);
+  }
+
+  .hero__container {
+    max-width: 60rem;
+  }
+}
